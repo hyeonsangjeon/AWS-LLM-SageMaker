@@ -1,3 +1,11 @@
+> **⚠️ ARCHIVED / LEGACY WORKSHOP (2026-12)**
+> This 2023–2024 SageMaker / Polyglot-Ko / legacy LangChain workshop repository is archived read-only (all historical lab domains/keys have been decommissioned).
+> For active, modern LLM fine-tuning and quantization workflows, see:
+> - [`hyeonsangjeon/tune-shrink-serve`](https://github.com/hyeonsangjeon/tune-shrink-serve)
+> - [`hyeonsangjeon/PDFtoQA-LLM-Trainer`](https://github.com/hyeonsangjeon/PDFtoQA-LLM-Trainer)
+> - [`aws-samples/aws-ai-ml-workshop-kr`](https://github.com/aws-samples/aws-ai-ml-workshop-kr)
+
+---
 # AWS-LLM-SageMaker
 
 개발자와 솔루션 빌더를 대상으로 하는 이 실습 워크샵에서는 [Amazon SageMaker](https://aws.amazon.com/sagemaker/)을 통해 파운데이션 모델(FM)을 활용하는 방법을 소개합니다.
